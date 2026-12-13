@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Spider Swarm VR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="overlay">
+    <div class="panel">
+      <h1>SPIDER SWARM VR</h1>
+      <p>Squash a spider. It splits into more spiders. Survive the swarm.</p>
+      <div class="stats">
+        <span>Score: <b id="score">0</b></span>
+        <span>Weapon: <b id="weapon">Web Popper</b></span>
+      </div>
+      <div class="shop">
+        <button data-weapon="1">Sticky Blaster — 30 pts</button>
+        <button data-weapon="2">Pulse Cannon — 75 pts</button>
+        <button data-weapon="3">Swarm Buster — 150 pts</button>
+      </div>
+      <button id="start">Enter Game</button>
+      <p class="hint">VR: use the trigger to fire. Move like a gorilla: plant your hands on the floor or walls and push away to launch yourself.</p>
+    </div>
+  </div>
+  <div id="hud">
+    <span>Score <b id="hudScore">0</b></span>
+    <span id="hudWeapon">Web Popper</span>
+    <span id="wave">Swarm: 1</span>
+    <button id="desktopShop">SHOP</button>
+  </div>
+  <div id="crosshair">+</div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
